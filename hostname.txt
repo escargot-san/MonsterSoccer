@@ -1,1 +1,1 @@
-monster-soccer.ddo.jp:8080
+monster-soccer.ddo.jp
